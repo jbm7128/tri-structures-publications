@@ -1,0 +1,5022 @@
+{
+ "updated": "2026-12-10T16:59:06+00:00",
+ "orcid": "0000-0001-8638-6546",
+ "pubs": [
+  {
+   "id": "https://openalex.org/W7202156466",
+   "doi": "https://doi.org/10.1063/5.0355735",
+   "title": "An automated magnetron sputtering chamber for ferroelectric thin film deposition",
+   "year": 2026,
+   "date": "2026-11-01",
+   "type": "article",
+   "venue": "Review of Scientific Instruments",
+   "detail": "97 (11), 113904",
+   "authors": [
+    {
+     "name": "Stanislav A. Udovenko",
+     "me": false
+    },
+    {
+     "name": "Ian Mercer",
+     "me": false
+    },
+    {
+     "name": "Minkyu Jung",
+     "me": false
+    },
+    {
+     "name": "Sarah Olandt",
+     "me": false
+    },
+    {
+     "name": "Ric Wilburn",
+     "me": false
+    },
+    {
+     "name": "Kevin Dressler",
+     "me": false
+    },
+    {
+     "name": "Susan E. Trolier-McKinstry",
+     "me": false
+    },
+    {
+     "name": "Jon-Paul Maria",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W7214923676",
+   "doi": "https://doi.org/10.1016/j.ijplas.2026.104834",
+   "title": "Microstructural influences on low-temperature grain-scale deformation behavior in an Fe-Ni alloy",
+   "year": 2026,
+   "date": "2026-09-30",
+   "type": "article",
+   "venue": "International Journal of Plasticity",
+   "detail": "207, 104834",
+   "authors": [
+    {
+     "name": "Raghul Asokkumar",
+     "me": false
+    },
+    {
+     "name": "Dhruv Anjaria",
+     "me": false
+    },
+    {
+     "name": "Kenneth M. Peterson",
+     "me": false
+    },
+    {
+     "name": "Reilly J. Knox",
+     "me": false
+    },
+    {
+     "name": "Katherine S. Shanks",
+     "me": false
+    },
+    {
+     "name": "Jean‐Charles Stinville",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W7164006019",
+   "doi": "https://doi.org/10.1016/j.actamat.2026.122633",
+   "title": "Probing the role of 3D intergranular interactions in local subcoercive switching of textured piezoelectric ceramics",
+   "year": 2026,
+   "date": "2026-08-13",
+   "type": "article",
+   "venue": "Acta Materialia",
+   "detail": "318, 122633",
+   "authors": [
+    {
+     "name": "Reilly J. Knox",
+     "me": false
+    },
+    {
+     "name": "Stanislav A. Udovenko",
+     "me": false
+    },
+    {
+     "name": "Betul Akkopru‐Akgun",
+     "me": false
+    },
+    {
+     "name": "Amlan Das",
+     "me": false
+    },
+    {
+     "name": "Mark A. Fanton",
+     "me": false
+    },
+    {
+     "name": "Susan E. Trolier-McKinstry",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W7169783149",
+   "doi": "https://doi.org/10.1016/j.actamat.2026.122552",
+   "title": "Microstructural strain distribution and plastic localization from grain boundary sliding activation in an FCC material",
+   "year": 2026,
+   "date": "2026-07-20",
+   "type": "article",
+   "venue": "Acta Materialia",
+   "detail": "317, 122552",
+   "authors": [
+    {
+     "name": "Dhruv Anjaria",
+     "me": false
+    },
+    {
+     "name": "Mathieu Calvat",
+     "me": false
+    },
+    {
+     "name": "H. L. Park",
+     "me": false
+    },
+    {
+     "name": "I. Woo",
+     "me": false
+    },
+    {
+     "name": "Rephayah L. Black",
+     "me": false
+    },
+    {
+     "name": "Gregory Sparks",
+     "me": false
+    },
+    {
+     "name": "Raghul Asokkumar",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Jean‐Charles Stinville",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W7162202776",
+   "doi": "https://doi.org/10.1016/j.actamat.2026.122371",
+   "title": "Observing dwell fatigue stress redistribution in Ti-6Al-4V grain neighborhoods using high energy X-rays",
+   "year": 2026,
+   "date": "2026-05-23",
+   "type": "article",
+   "venue": "Acta Materialia",
+   "detail": "314, 122371",
+   "authors": [
+    {
+     "name": "Kenneth M. Peterson",
+     "me": false
+    },
+    {
+     "name": "Kelly E. Nygren",
+     "me": false
+    },
+    {
+     "name": "Raghul Asokkumar",
+     "me": false
+    },
+    {
+     "name": "Sven E. Gustafson",
+     "me": false
+    },
+    {
+     "name": "Arthur R. Woll",
+     "me": false
+    },
+    {
+     "name": "Mark Obstalecki",
+     "me": false
+    },
+    {
+     "name": "Paul A. Shade",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4415152496",
+   "doi": "https://doi.org/10.1016/j.actamat.2026.122217",
+   "title": "Intragranular critical resolved shear stress distributions in polycrystalline titanium using in-situ point-focused high-energy diffraction microscopy",
+   "year": 2026,
+   "date": "2026-04-07",
+   "type": "article",
+   "venue": "Acta Materialia",
+   "detail": "312, 122217",
+   "authors": [
+    {
+     "name": "Wenxi Li",
+     "me": false
+    },
+    {
+     "name": "Hemant Sharma",
+     "me": false
+    },
+    {
+     "name": "Péter Kenesei",
+     "me": false
+    },
+    {
+     "name": "Jun‐Sang Park",
+     "me": false
+    },
+    {
+     "name": "Sidharth Ravi",
+     "me": false
+    },
+    {
+     "name": "Orcun Koray Celebi",
+     "me": false
+    },
+    {
+     "name": "Daegun You",
+     "me": false
+    },
+    {
+     "name": "Tolga Berkay Celebi",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Hüseyin Şehitoğlu",
+     "me": false
+    },
+    {
+     "name": "Ashley Bucsek",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W7154245681",
+   "doi": "https://doi.org/10.1111/jace.70725",
+   "title": "Linking Domain Structure Evolution at a Grain Boundary to Piezoelectric Response via Nano‐Diffraction",
+   "year": 2026,
+   "date": "2026-04-01",
+   "type": "article",
+   "venue": "Journal of the American Ceramic Society",
+   "detail": "109 (4), e70725",
+   "authors": [
+    {
+     "name": "Stanislav A. Udovenko",
+     "me": false
+    },
+    {
+     "name": "Ryan Hawks",
+     "me": false
+    },
+    {
+     "name": "Kae Nakamura",
+     "me": false
+    },
+    {
+     "name": "Reilly J. Knox",
+     "me": false
+    },
+    {
+     "name": "Kenneth M. Peterson",
+     "me": false
+    },
+    {
+     "name": "S. O. Hruszkewycz",
+     "me": false
+    },
+    {
+     "name": "Hanfei Yan",
+     "me": false
+    },
+    {
+     "name": "Ajith Pattammattel",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Susan E. Trolier-McKinstry",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W7147508741",
+   "doi": "https://doi.org/10.1016/j.commatsci.2026.114680",
+   "title": "Sensitivity of grain-averaged elastic strain and orientation predictions on the mesh density and boundary conditions in crystal plasticity finite element simulations",
+   "year": 2026,
+   "date": "2026-04-01",
+   "type": "article",
+   "venue": "Computational Materials Science",
+   "detail": "269, 114680",
+   "authors": [
+    {
+     "name": "Jeremiah Lethoba",
+     "me": false
+    },
+    {
+     "name": "Romain Quey",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Matthew Kasemer",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4415002747",
+   "doi": "https://doi.org/10.1007/s40962-025-01757-7",
+   "title": "A Joinery-Based Approach for Segmented Casting Molds Manufactured using 3D Sand Printing",
+   "year": 2025,
+   "date": "2025-10-09",
+   "type": "article",
+   "venue": "International Journal of Metalcasting",
+   "detail": "20 (4), 2706–2723",
+   "authors": [
+    {
+     "name": "Zachary Stiver",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Simon W. Miller",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4414251424",
+   "doi": "https://doi.org/10.31399/asm.hb.v25a.a0007117",
+   "title": "Fundamental Definitions in Residual Stress Analysis and Their Implications",
+   "year": 2025,
+   "date": "2025-09-16",
+   "type": "book-chapter",
+   "venue": "ASM International eBooks",
+   "detail": "1–17",
+   "authors": [
+    {
+     "name": "Ismail Cevdet Noyan",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4413840202",
+   "doi": "https://doi.org/10.1016/j.mechmat.2025.105480",
+   "title": "Integrated experiment and simulation co-design: A key infrastructure for predictive mesoscale materials modeling",
+   "year": 2025,
+   "date": "2025-08-30",
+   "type": "article",
+   "venue": "Mechanics of Materials",
+   "detail": "211, 105480",
+   "authors": [
+    {
+     "name": "Shailendra P. Joshi",
+     "me": false
+    },
+    {
+     "name": "Ashley Bucsek",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Samantha Hayes Daly",
+     "me": false
+    },
+    {
+     "name": "Suraj Ravindran",
+     "me": false
+    },
+    {
+     "name": "Jaime Marian",
+     "me": false
+    },
+    {
+     "name": "Miguel Aníbal Bessa",
+     "me": false
+    },
+    {
+     "name": "Surya R. Kalidindi",
+     "me": false
+    },
+    {
+     "name": "Nikhil Chandra Admal",
+     "me": false
+    },
+    {
+     "name": "Celia Reina",
+     "me": false
+    },
+    {
+     "name": "Somnath Ghosh",
+     "me": false
+    },
+    {
+     "name": "James A. Warren",
+     "me": false
+    },
+    {
+     "name": "Jorge Viñals",
+     "me": false
+    },
+    {
+     "name": "Ellad B. Tadmor",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4413127276",
+   "doi": "https://doi.org/10.1007/s10853-025-11248-z",
+   "title": "Determining anisotropic slip system rate sensitivities of Ti-6Al-4V using high-energy X-ray diffraction microscopy",
+   "year": 2025,
+   "date": "2025-08-10",
+   "type": "article",
+   "venue": "Journal of Materials Science",
+   "detail": "60 (41), 20081–20094",
+   "authors": [
+    {
+     "name": "Kenneth M. Peterson",
+     "me": false
+    },
+    {
+     "name": "Jun‐Sang Park",
+     "me": false
+    },
+    {
+     "name": "Péter Kenesei",
+     "me": false
+    },
+    {
+     "name": "Caleb W. Herr",
+     "me": false
+    },
+    {
+     "name": "Adam L. Pilchak",
+     "me": false
+    },
+    {
+     "name": "Matthew Kasemer",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4412657360",
+   "doi": "https://doi.org/10.1016/j.msea.2025.148824",
+   "title": "Elucidating texture and grain morphology contributions to the micromechanical response of additively manufactured Inconel 625",
+   "year": 2025,
+   "date": "2025-07-26",
+   "type": "article",
+   "venue": "Materials Science and Engineering A",
+   "detail": "944, 148824",
+   "authors": [
+    {
+     "name": "Reilly J. Knox",
+     "me": false
+    },
+    {
+     "name": "Robert A. Carson",
+     "me": false
+    },
+    {
+     "name": "Matt Rolchigo",
+     "me": false
+    },
+    {
+     "name": "Katherine S. Shanks",
+     "me": false
+    },
+    {
+     "name": "James F. Belak",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4411450372",
+   "doi": "https://doi.org/10.1016/j.msea.2025.148658",
+   "title": "Quantitative assessment of the role of local and neighborhood features on the grain-scale response of Inconel 718",
+   "year": 2025,
+   "date": "2025-06-19",
+   "type": "article",
+   "venue": "Materials Science and Engineering A",
+   "detail": "942, 148658",
+   "authors": [
+    {
+     "name": "Raghul Asokkumar",
+     "me": false
+    },
+    {
+     "name": "Dhruv Anjaria",
+     "me": false
+    },
+    {
+     "name": "Jean‐Charles Stinville",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4411369639",
+   "doi": "https://doi.org/10.1016/j.scriptamat.2025.116820",
+   "title": "Processing-dependent chemical ordering in Cu3Au characterized via non-destructive Bragg coherent diffraction imaging",
+   "year": 2025,
+   "date": "2025-06-17",
+   "type": "article",
+   "venue": "Scripta Materialia",
+   "detail": "267, 116820",
+   "authors": [
+    {
+     "name": "Nathaniel Warren",
+     "me": false
+    },
+    {
+     "name": "Chloe H. Skidmore",
+     "me": false
+    },
+    {
+     "name": "Katherine Harmon",
+     "me": false
+    },
+    {
+     "name": "Wonsuk Cha",
+     "me": false
+    },
+    {
+     "name": "Jon‐Paul Maria",
+     "me": false
+    },
+    {
+     "name": "S. O. Hruszkewycz",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4407739207",
+   "doi": "https://doi.org/10.1016/j.matchar.2025.114841",
+   "title": "Orientation reconstruction of transformation α titanium alloys via polarized light microscopy: Methodology and assessment",
+   "year": 2025,
+   "date": "2025-02-19",
+   "type": "article",
+   "venue": "Materials Characterization",
+   "detail": "222, 114841",
+   "authors": [
+    {
+     "name": "Amit Vikram Singh",
+     "me": false
+    },
+    {
+     "name": "Mark Obstalecki",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Michael G. Glavicic",
+     "me": false
+    },
+    {
+     "name": "Matthew Kasemer",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4407005410",
+   "doi": "https://doi.org/10.1107/s2053273325000403",
+   "title": "Deconvoluting thermomechanical effects in X-ray diffraction data using machine learning",
+   "year": 2025,
+   "date": "2025-01-31",
+   "type": "article",
+   "venue": "Acta Crystallographica Section A Foundations and Advances",
+   "detail": "81 (2), 137–150",
+   "authors": [
+    {
+     "name": "Rachel E. Lim",
+     "me": false
+    },
+    {
+     "name": "Shun‐Li Shang",
+     "me": false
+    },
+    {
+     "name": "Andrew Chihpin Chuang",
+     "me": false
+    },
+    {
+     "name": "Thien Q. Phan",
+     "me": false
+    },
+    {
+     "name": "Zi‐Kui Liu",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4403853539",
+   "doi": "https://doi.org/10.1107/s1600576724009026",
+   "title": "Mapping domain structures near a grain boundary in a lead zirconate titanate ferroelectric film using X-ray nanodiffraction",
+   "year": 2024,
+   "date": "2024-10-29",
+   "type": "article",
+   "venue": "Journal of Applied Crystallography",
+   "detail": "57 (6), 1789–1799",
+   "authors": [
+    {
+     "name": "Stanislav A. Udovenko",
+     "me": false
+    },
+    {
+     "name": "Yeongwoo Son",
+     "me": false
+    },
+    {
+     "name": "Pannawit Tipsawat",
+     "me": false
+    },
+    {
+     "name": "Reilly J. Knox",
+     "me": false
+    },
+    {
+     "name": "S. O. Hruszkewycz",
+     "me": false
+    },
+    {
+     "name": "Hanfei Yan",
+     "me": false
+    },
+    {
+     "name": "Xiaojing Huang",
+     "me": false
+    },
+    {
+     "name": "Ajith Pattammattel",
+     "me": false
+    },
+    {
+     "name": "Marc Zajac",
+     "me": false
+    },
+    {
+     "name": "Wonsuk Cha",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Susan E. Trolier-McKinstry",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4403280568",
+   "doi": "https://doi.org/10.1016/j.matchar.2024.114432",
+   "title": "The influence of substantial intragranular orientation gradients on the micromechanical response of heavily-worked material",
+   "year": 2024,
+   "date": "2024-10-09",
+   "type": "article",
+   "venue": "Materials Characterization",
+   "detail": "217, 114432",
+   "authors": [
+    {
+     "name": "Karthik Shankar",
+     "me": false
+    },
+    {
+     "name": "Meddelin Setiawan",
+     "me": false
+    },
+    {
+     "name": "Katherine S. Shanks",
+     "me": false
+    },
+    {
+     "name": "Matthew E. Krug",
+     "me": false
+    },
+    {
+     "name": "Matthew Kasemer",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4403015821",
+   "doi": "https://doi.org/10.1016/j.ijfatigue.2024.108630",
+   "title": "3D in situ observations of stress redistribution in Ti-6Al-4V within rogue grain neighborhoods during monotonic and cyclic loading",
+   "year": 2024,
+   "date": "2024-10-01",
+   "type": "article",
+   "venue": "International Journal of Fatigue",
+   "detail": "190, 108630",
+   "authors": [
+    {
+     "name": "Kenneth M. Peterson",
+     "me": false
+    },
+    {
+     "name": "Michelle Harr",
+     "me": false
+    },
+    {
+     "name": "Adam L. Pilchak",
+     "me": false
+    },
+    {
+     "name": "Sheldon Lee Semiatin",
+     "me": false
+    },
+    {
+     "name": "N. C. Levkulich",
+     "me": false
+    },
+    {
+     "name": "Jacob P. C. Ruff",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4401635305",
+   "doi": "https://doi.org/10.1117/12.3033678",
+   "title": "Evaluating residual stresses of Pt thin films for use as reflective layers on astronomical x-ray gratings",
+   "year": 2024,
+   "date": "2024-08-16",
+   "type": "conference-paper",
+   "venue": "",
+   "detail": "26",
+   "authors": [
+    {
+     "name": "Taylor S. Wood",
+     "me": false
+    },
+    {
+     "name": "Jake McCoy",
+     "me": false
+    },
+    {
+     "name": "Louisa Smieska",
+     "me": false
+    },
+    {
+     "name": "Arthur R. Woll",
+     "me": false
+    },
+    {
+     "name": "Fabien Grisé",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Randall L. McEntaffer",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4401067467",
+   "doi": "https://doi.org/10.1088/1361-6501/ad6896",
+   "title": "Depth-resolved characterization of centrifugal disk finishing of additively manufactured Inconel 718",
+   "year": 2024,
+   "date": "2024-08-08",
+   "type": "article",
+   "venue": "Measurement Science and Technology",
+   "detail": "35 (11), 115601",
+   "authors": [
+    {
+     "name": "Kenneth M Peterson",
+     "me": false
+    },
+    {
+     "name": "Mustafa Rifat",
+     "me": false
+    },
+    {
+     "name": "Edward C. DeMeter",
+     "me": false
+    },
+    {
+     "name": "Saurabh Basu",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4400856378",
+   "doi": "https://doi.org/10.1016/j.ijplas.2024.104076",
+   "title": "The development of grain resolved stress fields around notch tips in soft-textured zirconium polycrystals: A three-dimensional synchrotron X-ray diffraction study",
+   "year": 2024,
+   "date": "2024-07-20",
+   "type": "article",
+   "venue": "International Journal of Plasticity",
+   "detail": "181, 104076",
+   "authors": [
+    {
+     "name": "Karim Louca",
+     "me": false
+    },
+    {
+     "name": "Katherine S. Shanks",
+     "me": false
+    },
+    {
+     "name": "Amlan Das",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Robert David Klassen",
+     "me": false
+    },
+    {
+     "name": "Hamidreza Abdolvand",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4400731779",
+   "doi": "https://doi.org/10.1007/s40192-024-00372-4",
+   "title": "Outcomes and Conclusions from the 2022 AM Bench Measurements, Challenge Problems, Modeling Submissions, and Conference",
+   "year": 2024,
+   "date": "2024-07-17",
+   "type": "article",
+   "venue": "Integrating materials and manufacturing innovation",
+   "detail": "13 (3), 598–621",
+   "authors": [
+    {
+     "name": "Lyle E. Levine",
+     "me": false
+    },
+    {
+     "name": "Brandon M. Lane",
+     "me": false
+    },
+    {
+     "name": "Chandler A. Becker",
+     "me": false
+    },
+    {
+     "name": "James F. Belak",
+     "me": false
+    },
+    {
+     "name": "Robert A. Carson",
+     "me": false
+    },
+    {
+     "name": "David C. Deisenroth",
+     "me": false
+    },
+    {
+     "name": "Edward H. Glaessgen",
+     "me": false
+    },
+    {
+     "name": "Thomas H. Gnaupel-Herold",
+     "me": false
+    },
+    {
+     "name": "Michael Gorelik",
+     "me": false
+    },
+    {
+     "name": "Gretchen Greene",
+     "me": false
+    },
+    {
+     "name": "Saadi A. Habib",
+     "me": false
+    },
+    {
+     "name": "Callie I. Higgins",
+     "me": false
+    },
+    {
+     "name": "Michael R. Hill",
+     "me": false
+    },
+    {
+     "name": "Nikolas W. Hrabe",
+     "me": false
+    },
+    {
+     "name": "Jason P. Killgore",
+     "me": false
+    },
+    {
+     "name": "Jai Won Kim",
+     "me": false
+    },
+    {
+     "name": "Gerard Lemson",
+     "me": false
+    },
+    {
+     "name": "Kalman B. Migler",
+     "me": false
+    },
+    {
+     "name": "Shawn P. Moylan",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Thien Q. Phan",
+     "me": false
+    },
+    {
+     "name": "Maxwell Praniewicz",
+     "me": false
+    },
+    {
+     "name": "David J. Rowenhorst",
+     "me": false
+    },
+    {
+     "name": "Edwin J. Schwalbach",
+     "me": false
+    },
+    {
+     "name": "Jonathan E. Seppala",
+     "me": false
+    },
+    {
+     "name": "Brian J. Simonds",
+     "me": false
+    },
+    {
+     "name": "Mark R. Stoudt",
+     "me": false
+    },
+    {
+     "name": "Jordan S. Weaver",
+     "me": false
+    },
+    {
+     "name": "Ho Yeung",
+     "me": false
+    },
+    {
+     "name": "Fan Zhang",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4399771452",
+   "doi": "https://doi.org/10.1016/j.actamat.2024.120106",
+   "title": "Plastic deformation delocalization at cryogenic temperatures in a nickel-based superalloy",
+   "year": 2024,
+   "date": "2024-06-18",
+   "type": "article",
+   "venue": "Acta Materialia",
+   "detail": "276, 120106",
+   "authors": [
+    {
+     "name": "Dhruv Anjaria",
+     "me": false
+    },
+    {
+     "name": "Milan Heczko",
+     "me": false
+    },
+    {
+     "name": "Rephayah L. Black",
+     "me": false
+    },
+    {
+     "name": "Chris Bean",
+     "me": false
+    },
+    {
+     "name": "Michael A. Reynolds",
+     "me": false
+    },
+    {
+     "name": "Kun Zhang",
+     "me": false
+    },
+    {
+     "name": "Damien Texier",
+     "me": false
+    },
+    {
+     "name": "Valéry Valle",
+     "me": false
+    },
+    {
+     "name": "Michael J. Mills",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Jean‐Charles Stinville",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4399206061",
+   "doi": "https://doi.org/10.1016/j.scriptamat.2024.116200",
+   "title": "Revisiting First-Principles Thermodynamics by Quasiharmonic Approach: Application to Study Thermal Expansion of Additively-Manufactured Inconel 625",
+   "year": 2024,
+   "date": "2024-05-31",
+   "type": "article",
+   "venue": "Scripta Materialia",
+   "detail": "250, 116200",
+   "authors": [
+    {
+     "name": "Shun‐Li Shang",
+     "me": false
+    },
+    {
+     "name": "Rushi Gong",
+     "me": false
+    },
+    {
+     "name": "Michael C. Gao",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Zi‐Kui Liu",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4392560400",
+   "doi": "https://doi.org/10.1016/j.addma.2024.104070",
+   "title": "Novel bulk triaxial residual stress mapping in an additive manufactured bridge sample by coupling energy dispersive X-ray diffraction and contour method measurements",
+   "year": 2024,
+   "date": "2024-03-01",
+   "type": "article",
+   "venue": "Additive manufacturing",
+   "detail": "83, 104070",
+   "authors": [
+    {
+     "name": "Nicholas A. Bachus",
+     "me": false
+    },
+    {
+     "name": "Maria Strantza",
+     "me": false
+    },
+    {
+     "name": "Bjørn Clausen",
+     "me": false
+    },
+    {
+     "name": "Christopher R. D’Elia",
+     "me": false
+    },
+    {
+     "name": "Michael R. Hill",
+     "me": false
+    },
+    {
+     "name": "J. Y. Peter Ko",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Donald W. Brown",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4390909042",
+   "doi": "https://doi.org/10.1007/s40192-023-00328-0",
+   "title": "Phase Identification in Synchrotron X-ray Diffraction Patterns of Ti–6Al–4V Using Computer Vision and Deep Learning",
+   "year": 2024,
+   "date": "2024-01-16",
+   "type": "article",
+   "venue": "Integrating materials and manufacturing innovation",
+   "detail": "13 (1), 36–52",
+   "authors": [
+    {
+     "name": "Weiqi Yue",
+     "me": false
+    },
+    {
+     "name": "Pawan Kumar Tripathi",
+     "me": false
+    },
+    {
+     "name": "Gabriel Ponon",
+     "me": false
+    },
+    {
+     "name": "Zhuldyz Ualikhankyzy",
+     "me": false
+    },
+    {
+     "name": "Donald W. Brown",
+     "me": false
+    },
+    {
+     "name": "Bjørn Clausen",
+     "me": false
+    },
+    {
+     "name": "Maria Strantza",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Matthew A. Willard",
+     "me": false
+    },
+    {
+     "name": "F. Ernst",
+     "me": false
+    },
+    {
+     "name": "Erman Ayday",
+     "me": false
+    },
+    {
+     "name": "Vipin Chaudhary",
+     "me": false
+    },
+    {
+     "name": "Roger H. French",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4390747004",
+   "doi": "https://doi.org/10.1016/j.ijfatigue.2024.108153",
+   "title": "Exploring the role of Type-II residual stresses in a laser powder bed fusion nickel-based superalloy using measurement and modeling",
+   "year": 2024,
+   "date": "2024-01-11",
+   "type": "article",
+   "venue": "International Journal of Fatigue",
+   "detail": "181, 108153",
+   "authors": [
+    {
+     "name": "Wesley A. Tayon",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Saikumar Reddy Yeratapally",
+     "me": false
+    },
+    {
+     "name": "Thien Q. Phan",
+     "me": false
+    },
+    {
+     "name": "Jacob D. Hochhalter",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4390651168",
+   "doi": "https://doi.org/10.1016/j.actamat.2024.119659",
+   "title": "3D In-Situ Characterization of Dislocation Density in Nickel-Titanium Shape Memory Alloys Using High-Energy Diffraction Microscopy",
+   "year": 2024,
+   "date": "2024-01-07",
+   "type": "article",
+   "venue": "Acta Materialia",
+   "detail": "266, 119659",
+   "authors": [
+    {
+     "name": "Wenxi Li",
+     "me": false
+    },
+    {
+     "name": "Sangwon Lee",
+     "me": false
+    },
+    {
+     "name": "Tianchi Zhang",
+     "me": false
+    },
+    {
+     "name": "Yuefeng Jin",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Lee Casalena",
+     "me": false
+    },
+    {
+     "name": "Michael J. Mills",
+     "me": false
+    },
+    {
+     "name": "Ashley Bucsek",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4390544512",
+   "doi": "https://doi.org/10.1063/5.0179809",
+   "title": "Low temperature recovery of OFF-state stress induced degradation of AlGaN/GaN high electron mobility transistors",
+   "year": 2024,
+   "date": "2024-01-01",
+   "type": "article",
+   "venue": "Applied Physics Letters",
+   "detail": "124 (1), 013507",
+   "authors": [
+    {
+     "name": "Nahid Sultan Al‐Mamun",
+     "me": false
+    },
+    {
+     "name": "Dina Sheyfer",
+     "me": false
+    },
+    {
+     "name": "Wenjun Liu",
+     "me": false
+    },
+    {
+     "name": "Aman Haque",
+     "me": false
+    },
+    {
+     "name": "Douglas E. Wolfe",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4390264451",
+   "doi": "https://doi.org/10.1007/s11661-023-07277-5",
+   "title": "An In Situ Study of the Role of Pressure on Fe Recrystallization and Grain Growth During Thermomechanical Processing",
+   "year": 2023,
+   "date": "2023-12-27",
+   "type": "article",
+   "venue": "Metallurgical and Materials Transactions A",
+   "detail": "55 (2), 368–374",
+   "authors": [
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Lukas A. Kissel",
+     "me": false
+    },
+    {
+     "name": "M. L. Whitaker",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4387514162",
+   "doi": "https://doi.org/10.1038/s43246-023-00404-0",
+   "title": "Dendritic deformation modes in additive manufacturing revealed by operando x-ray diffraction",
+   "year": 2023,
+   "date": "2023-10-10",
+   "type": "article",
+   "venue": "Communications Materials",
+   "detail": "4 (1), 76",
+   "authors": [
+    {
+     "name": "Adrita Dass",
+     "me": false
+    },
+    {
+     "name": "Chenxi Tian",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Atieh Moridi",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4387492969",
+   "doi": "https://doi.org/10.1021/acsami.3c09445",
+   "title": "Revealing Deformation Mechanisms in Polymer-Grafted Thermoplastic Elastomers via In Situ Small-Angle X-ray Scattering",
+   "year": 2023,
+   "date": "2023-10-10",
+   "type": "review",
+   "venue": "ACS Applied Materials & Interfaces",
+   "detail": "15 (50), 57941–57949",
+   "authors": [
+    {
+     "name": "Vincent M. Torres",
+     "me": false
+    },
+    {
+     "name": "Erik T. Furton",
+     "me": false
+    },
+    {
+     "name": "Jensen N. Sevening",
+     "me": false
+    },
+    {
+     "name": "Elisabeth C. Lloyd",
+     "me": false
+    },
+    {
+     "name": "Masafumi Fukuto",
+     "me": false
+    },
+    {
+     "name": "Ruipeng Li",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Allison M. Beese",
+     "me": false
+    },
+    {
+     "name": "Bryan D. Vogt",
+     "me": false
+    },
+    {
+     "name": "Robert J. Hickey",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4387362762",
+   "doi": "https://doi.org/10.1117/12.2677465",
+   "title": "Characterizing nanoscale thin-film residual stresses for stress mitigation and engineering in next-generation x-ray optics",
+   "year": 2023,
+   "date": "2023-10-05",
+   "type": "conference-paper",
+   "venue": "Optics for EUV, X-Ray, and Gamma-Ray Astronomy",
+   "detail": "24",
+   "authors": [
+    {
+     "name": "Taylor S. Wood",
+     "me": false
+    },
+    {
+     "name": "Hazar Șeren",
+     "me": false
+    },
+    {
+     "name": "Arthur R. Woll",
+     "me": false
+    },
+    {
+     "name": "Louisa Smieska",
+     "me": false
+    },
+    {
+     "name": "Kirt A. Page",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Randall L. McEntaffer",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4396801416",
+   "doi": "https://doi.org/10.1107/s2053273323091623",
+   "title": "Characterization of 3D slip fields in deforming polycrystals",
+   "year": 2023,
+   "date": "2023-08-22",
+   "type": "conference-abstract",
+   "venue": "Acta Crystallographica Section A Foundations and Advances",
+   "detail": "79 (a2), C453",
+   "authors": [
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Kelly E. Nygren",
+     "me": false
+    },
+    {
+     "name": "M. Miller",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4385683940",
+   "doi": "https://doi.org/10.1107/s1600576723004351",
+   "title": "Representative volume elements of strain/stress fields measured by diffraction techniques",
+   "year": 2023,
+   "date": "2023-07-20",
+   "type": "article",
+   "venue": "Journal of Applied Crystallography",
+   "detail": "56 (4), 1144–1167",
+   "authors": [
+    {
+     "name": "M. Hazar Seren",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Ismail Cevdet Noyan",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4385684614",
+   "doi": "https://doi.org/10.1107/s1600576723005198",
+   "title": "Combining synchrotron X-ray diffraction, mechanistic modeling and machine learning for in situ subsurface temperature quantification during laser melting",
+   "year": 2023,
+   "date": "2023-07-20",
+   "type": "article",
+   "venue": "Journal of Applied Crystallography",
+   "detail": "56 (4), 1131–1143",
+   "authors": [
+    {
+     "name": "Rachel E. Lim",
+     "me": false
+    },
+    {
+     "name": "Tuhin Mukherjee",
+     "me": false
+    },
+    {
+     "name": "Andrew Chihpin Chuang",
+     "me": false
+    },
+    {
+     "name": "Thien Q. Phan",
+     "me": false
+    },
+    {
+     "name": "T. DebRoy",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4382931815",
+   "doi": "https://doi.org/10.1007/s11661-023-07114-9",
+   "title": "Using the Ti–Al System to Understand Plasticity and Its Connection to Fracture and Fatigue in α Ti Alloys",
+   "year": 2023,
+   "date": "2023-07-03",
+   "type": "review",
+   "venue": "Metallurgical and Materials Transactions A",
+   "detail": "54 (9), 3373–3388",
+   "authors": [
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Kenneth M. Peterson",
+     "me": false
+    },
+    {
+     "name": "Paul A. Shade",
+     "me": false
+    },
+    {
+     "name": "Adam L. Pilchak",
+     "me": false
+    },
+    {
+     "name": "David Dye",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4378839968",
+   "doi": "https://doi.org/10.1016/j.mtla.2023.101813",
+   "title": "On the formation of pileups during nano-scratching of Inconel 718 produced using additive manufacturing",
+   "year": 2023,
+   "date": "2023-05-31",
+   "type": "article",
+   "venue": "Materialia",
+   "detail": "30, 101813",
+   "authors": [
+    {
+     "name": "Mustafa Rifat",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Edward C. DeMeter",
+     "me": false
+    },
+    {
+     "name": "Saurabh Basu",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4320881634",
+   "doi": "https://doi.org/10.1016/j.ijsolstr.2023.112162",
+   "title": "Examining the micromechanics of cementitious composites using In-Situ X-ray measurements",
+   "year": 2023,
+   "date": "2023-02-15",
+   "type": "article",
+   "venue": "International Journal of Solids and Structures",
+   "detail": "267, 112162",
+   "authors": [
+    {
+     "name": "Ryan Hurley",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Eric B. Herbold",
+     "me": false
+    },
+    {
+     "name": "Chongpu Zhai",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4319166920",
+   "doi": "https://doi.org/10.1016/j.matchar.2023.112692",
+   "title": "Grain scale residual stress response after quasi-static and high strain rate loading in SS316L",
+   "year": 2023,
+   "date": "2023-01-19",
+   "type": "article",
+   "venue": "Materials Characterization",
+   "detail": "197, 112692",
+   "authors": [
+    {
+     "name": "Sven E. Gustafson",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Brett D. Sanborn",
+     "me": false
+    },
+    {
+     "name": "Michael D. Sangid",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4312203691",
+   "doi": "https://doi.org/10.1038/s41524-022-00952-y",
+   "title": "Graph neural network modeling of grain-scale anisotropic elastic behavior using simulated and measured microscale data",
+   "year": 2022,
+   "date": "2022-12-24",
+   "type": "article",
+   "venue": "npj Computational Materials",
+   "detail": "8 (1), 259",
+   "authors": [
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Calvin R. Pash",
+     "me": false
+    },
+    {
+     "name": "Austin R. Benson",
+     "me": false
+    },
+    {
+     "name": "Matthew Kasemer",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4303982856",
+   "doi": "https://doi.org/10.1038/s41467-022-33437-z",
+   "title": "The influence of alloying on slip intermittency and the implications for dwell fatigue in titanium",
+   "year": 2022,
+   "date": "2022-10-10",
+   "type": "article",
+   "venue": "Nature Communications",
+   "detail": "13 (1), 5949",
+   "authors": [
+    {
+     "name": "Felicity F. Worsnop",
+     "me": false
+    },
+    {
+     "name": "Rachel E. Lim",
+     "me": false
+    },
+    {
+     "name": "Joel V. Bernier",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Yilun Xu",
+     "me": false
+    },
+    {
+     "name": "Thomas McAuliffe",
+     "me": false
+    },
+    {
+     "name": "David J. Rugg",
+     "me": false
+    },
+    {
+     "name": "David Dye",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4303983694",
+   "doi": "https://doi.org/10.1063/5.0109606",
+   "title": "Non-destructive depth-resolved characterization of residual strain fields in high electron mobility transistors using differential aperture x-ray microscopy",
+   "year": 2022,
+   "date": "2022-10-10",
+   "type": "article",
+   "venue": "Journal of Applied Physics",
+   "detail": "132 (14), 144503",
+   "authors": [
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Md Abu Jafar Rasel",
+     "me": false
+    },
+    {
+     "name": "Rachel E. Lim",
+     "me": false
+    },
+    {
+     "name": "Dina Sheyfer",
+     "me": false
+    },
+    {
+     "name": "Wenjun Liu",
+     "me": false
+    },
+    {
+     "name": "Aman Haque",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4286484659",
+   "doi": "https://doi.org/10.1117/12.2630285",
+   "title": "Evaluating stress and reflectance of novel materials for use as reflective layers on X-ray gratings",
+   "year": 2022,
+   "date": "2022-07-21",
+   "type": "conference-paper",
+   "venue": "Space Telescopes and Instrumentation: Ultraviolet to Gamma Ray",
+   "detail": "221",
+   "authors": [
+    {
+     "name": "Taylor S. Wood",
+     "me": false
+    },
+    {
+     "name": "Fabien Grisé",
+     "me": false
+    },
+    {
+     "name": "Jake McCoy",
+     "me": false
+    },
+    {
+     "name": "Eli Papadopoulos",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Takashi Okajima",
+     "me": false
+    },
+    {
+     "name": "M. Hazar Seren",
+     "me": false
+    },
+    {
+     "name": "Randall L. McEntaffer",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4283802269",
+   "doi": "https://doi.org/10.1016/j.ijplas.2022.103367",
+   "title": "Crystal plasticity modeling of strain-induced martensitic transformations to predict strain rate and temperature sensitive behavior of 304 L steels: Applications to tension, compression, torsion, and impact",
+   "year": 2022,
+   "date": "2022-07-03",
+   "type": "article",
+   "venue": "International Journal of Plasticity",
+   "detail": "156, 103367",
+   "authors": [
+    {
+     "name": "Zhangxi Feng",
+     "me": false
+    },
+    {
+     "name": "Reeju Pokharel",
+     "me": false
+    },
+    {
+     "name": "Sven C. Vogel",
+     "me": false
+    },
+    {
+     "name": "Ricardo A. Lebensohn",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Eloisa Zepeda‐Alarcon",
+     "me": false
+    },
+    {
+     "name": "Bjørn Clausen",
+     "me": false
+    },
+    {
+     "name": "Ramon M. Martinez",
+     "me": false
+    },
+    {
+     "name": "George Thompson Gray III",
+     "me": false
+    },
+    {
+     "name": "Marko Knežević",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4284900112",
+   "doi": "https://doi.org/10.1063/5.0081186",
+   "title": "Laser based directed energy deposition system for operando synchrotron x-ray experiments",
+   "year": 2022,
+   "date": "2022-07-01",
+   "type": "article",
+   "venue": "Review of Scientific Instruments",
+   "detail": "93 (7), 075106",
+   "authors": [
+    {
+     "name": "Adrita Dass",
+     "me": false
+    },
+    {
+     "name": "Ashlee Gabourel",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Atieh Moridi",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4210633369",
+   "doi": "https://doi.org/10.1007/978-3-030-92533-8_26",
+   "title": "Characterization of Binary Solute Contributions to Cyclic Deformation in Magnesium Alloys by High-Energy X-Ray Diffraction",
+   "year": 2022,
+   "date": "2022-02-05",
+   "type": "book-chapter",
+   "venue": "The minerals, metals & materials series",
+   "detail": "157–159",
+   "authors": [
+    {
+     "name": "Duncan A. Greeley",
+     "me": false
+    },
+    {
+     "name": "Mohammadreza Yaghoobi",
+     "me": false
+    },
+    {
+     "name": "Katherine S. Shanks",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Veera Sundararaghavan",
+     "me": false
+    },
+    {
+     "name": "John E. Allison",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4206063243",
+   "doi": "https://doi.org/10.1016/j.msea.2021.142498",
+   "title": "Quantifying the effect of macrozones on the cold-dwell fatigue response of UD-rolled Ti-6Al-4V using high-energy X-ray diffraction",
+   "year": 2022,
+   "date": "2022-01-01",
+   "type": "article",
+   "venue": "Materials Science and Engineering A",
+   "detail": "834, 142498",
+   "authors": [
+    {
+     "name": "Christos Triantafyllou",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Andrew T. McBride",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3211664773",
+   "doi": "https://doi.org/10.1016/j.ijfatigue.2021.106614",
+   "title": "Grain reorientation and stress-state evolution during cyclic loading of an α -Ti alloy below the elastic limit",
+   "year": 2021,
+   "date": "2021-11-13",
+   "type": "article",
+   "venue": "International Journal of Fatigue",
+   "detail": "156, 106614",
+   "authors": [
+    {
+     "name": "Rachel E. Lim",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Joel V. Bernier",
+     "me": false
+    },
+    {
+     "name": "Paul A. Shade",
+     "me": false
+    },
+    {
+     "name": "Anthony D. Rollett",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3159650601",
+   "doi": "https://doi.org/10.1016/j.actamat.2021.117372",
+   "title": "Analysis of a three-dimensional slip field in a hexagonal Ti alloy from in-situ high-energy X-ray diffraction microscopy data",
+   "year": 2021,
+   "date": "2021-10-09",
+   "type": "article",
+   "venue": "Acta Materialia",
+   "detail": "221, 117372",
+   "authors": [
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Kelly E. Nygren",
+     "me": false
+    },
+    {
+     "name": "Matthew P. Miller",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3206747992",
+   "doi": "https://doi.org/10.3390/ma14205919",
+   "title": "Formation of Dislocations and Stacking Faults in Embedded Individual Grains during In Situ Tensile Loading of an Austenitic Stainless Steel",
+   "year": 2021,
+   "date": "2021-10-09",
+   "type": "article",
+   "venue": "Materials",
+   "detail": "14 (20), 5919",
+   "authors": [
+    {
+     "name": "Benjamin Neding",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Johan Hektor",
+     "me": false
+    },
+    {
+     "name": "Peter Hedström",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3203425668",
+   "doi": "https://doi.org/10.1007/s11661-021-06455-7",
+   "title": "Evolution of the Microstructure of Laser Powder Bed Fusion Ti-6Al-4V During Post-Build Heat Treatment",
+   "year": 2021,
+   "date": "2021-10-04",
+   "type": "article",
+   "venue": "Metallurgical and Materials Transactions A",
+   "detail": "52 (12), 5165–5181",
+   "authors": [
+    {
+     "name": "Donald W. Brown",
+     "me": false
+    },
+    {
+     "name": "Veronica Anghel",
+     "me": false
+    },
+    {
+     "name": "Levente Balogh",
+     "me": false
+    },
+    {
+     "name": "Bjørn Clausen",
+     "me": false
+    },
+    {
+     "name": "Nathan Scott Johnson",
+     "me": false
+    },
+    {
+     "name": "R. M. Martinez",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Gennady Rafailov",
+     "me": false
+    },
+    {
+     "name": "Lucas Ravkov",
+     "me": false
+    },
+    {
+     "name": "Maria Strantza",
+     "me": false
+    },
+    {
+     "name": "Eloisa Zepeda‐Alarcon",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3202189197",
+   "doi": "https://doi.org/10.1107/s1600576721008712",
+   "title": "Refinements in phase fraction determination of textured alloys from transmission diffraction data",
+   "year": 2021,
+   "date": "2021-10-01",
+   "type": "article",
+   "venue": "Journal of Applied Crystallography",
+   "detail": "54 (5), 1480–1489",
+   "authors": [
+    {
+     "name": "Adam A. Creuziger",
+     "me": false
+    },
+    {
+     "name": "Thien Q. Phan",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3198051554",
+   "doi": "https://doi.org/10.1016/j.matdes.2021.110053",
+   "title": "Interpretation of intragranular strain fields in high-energy synchrotron X-ray experiments via finite element simulations and analysis of incompatible deformation",
+   "year": 2021,
+   "date": "2021-08-26",
+   "type": "article",
+   "venue": "Materials & Design",
+   "detail": "210, 110053",
+   "authors": [
+    {
+     "name": "Diwakar Naragani",
+     "me": false
+    },
+    {
+     "name": "Paul A. Shade",
+     "me": false
+    },
+    {
+     "name": "William D. Musinski",
+     "me": false
+    },
+    {
+     "name": "Donald E. Boyce",
+     "me": false
+    },
+    {
+     "name": "Mark Obstalecki",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Joel V. Bernier",
+     "me": false
+    },
+    {
+     "name": "A.J. Beaudoin",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3196223561",
+   "doi": "https://doi.org/10.1016/j.ijplas.2021.103087",
+   "title": "Large rotations of the grain-scale stress tensor during yielding set the stage for failure",
+   "year": 2021,
+   "date": "2021-08-18",
+   "type": "article",
+   "venue": "International Journal of Plasticity",
+   "detail": "146, 103087",
+   "authors": [
+    {
+     "name": "Jishnu J. Bhattacharyya",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Sean R. Agnew",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3195742749",
+   "doi": "https://doi.org/10.1016/j.actamat.2021.117236",
+   "title": "Epitaxial re-solidification of laser-melted Ni-Mn-Ga single crystal",
+   "year": 2021,
+   "date": "2021-08-12",
+   "type": "article",
+   "venue": "Acta Materialia",
+   "detail": "219, 117236",
+   "authors": [
+    {
+     "name": "Jakub Toman",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Peter Müllner",
+     "me": false
+    },
+    {
+     "name": "Markus Chmielus",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3175319146",
+   "doi": "https://doi.org/10.1016/j.actamat.2021.117120",
+   "title": "Evaluating the grain-scale deformation behavior of a single-phase FCC high entropy alloy using synchrotron high energy diffraction microscopy",
+   "year": 2021,
+   "date": "2021-06-24",
+   "type": "article",
+   "venue": "Acta Materialia",
+   "detail": "215, 117120",
+   "authors": [
+    {
+     "name": "Jerard V. Gordon",
+     "me": false
+    },
+    {
+     "name": "Rachel E. Lim",
+     "me": false
+    },
+    {
+     "name": "Matthew J. Wilkin",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Ricardo A. Lebensohn",
+     "me": false
+    },
+    {
+     "name": "Anthony D. Rollett",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3176164103",
+   "doi": "https://doi.org/10.1016/j.compositesb.2021.109086",
+   "title": "Synchrotron X-ray diffraction studies of the phase-specific deformation in additively manufactured Ni–CrC composites",
+   "year": 2021,
+   "date": "2021-06-16",
+   "type": "article",
+   "venue": "Composites Part B Engineering",
+   "detail": "222, 109086",
+   "authors": [
+    {
+     "name": "Lewei He",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Aaron T. Nardi",
+     "me": false
+    },
+    {
+     "name": "Mostafa Hassani",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3161160837",
+   "doi": "https://doi.org/10.1016/j.addma.2021.102003",
+   "title": "Effect of the scanning strategy on the formation of residual stresses in additively manufactured Ti-6Al-4V",
+   "year": 2021,
+   "date": "2021-05-19",
+   "type": "article",
+   "venue": "Additive manufacturing",
+   "detail": "45, 102003",
+   "authors": [
+    {
+     "name": "Maria Strantza",
+     "me": false
+    },
+    {
+     "name": "Rishi K. Ganeriwala",
+     "me": false
+    },
+    {
+     "name": "Bjørn Clausen",
+     "me": false
+    },
+    {
+     "name": "Thien Q. Phan",
+     "me": false
+    },
+    {
+     "name": "Lyle E. Levine",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Jacob P. C. Ruff",
+     "me": false
+    },
+    {
+     "name": "Wayne E. King",
+     "me": false
+    },
+    {
+     "name": "Nathan Scott Johnson",
+     "me": false
+    },
+    {
+     "name": "Ramon M. Martinez",
+     "me": false
+    },
+    {
+     "name": "Veronica Anghel",
+     "me": false
+    },
+    {
+     "name": "Gennady Rafailov",
+     "me": false
+    },
+    {
+     "name": "Donald W. Brown",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3134643057",
+   "doi": "https://doi.org/10.1016/j.msea.2021.141034",
+   "title": "Investigation of porosity, texture, and deformation behavior using high energy X-rays during in-situ tensile loading in additively manufactured 316L stainless steel",
+   "year": 2021,
+   "date": "2021-03-07",
+   "type": "article",
+   "venue": "Materials Science and Engineering A",
+   "detail": "810, 141034",
+   "authors": [
+    {
+     "name": "Aeriel D. Murphy-Leonard",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Patrick G. Callahan",
+     "me": false
+    },
+    {
+     "name": "Zach K. Heinkel",
+     "me": false
+    },
+    {
+     "name": "Christopher E. Jasien",
+     "me": false
+    },
+    {
+     "name": "David J. Rowenhorst",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3134046617",
+   "doi": "https://doi.org/10.1016/j.mtla.2021.101063",
+   "title": "Statistical aspects of grain-level strain evolution and reorientation during the heating and elastic-plastic loading of a Ni-base superalloy at elevated temperature",
+   "year": 2021,
+   "date": "2021-03-07",
+   "type": "article",
+   "venue": "Materialia",
+   "detail": "16, 101063",
+   "authors": [
+    {
+     "name": "William D. Musinski",
+     "me": false
+    },
+    {
+     "name": "Paul A. Shade",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Joel V. Bernier",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3132491348",
+   "doi": "https://doi.org/10.1007/978-3-030-65528-0_12",
+   "title": "Understanding Twinning-Detwinning Behavior of Unalloyed Mg During Low-Cycle Fatigue Using High Energy X-ray Diffraction",
+   "year": 2021,
+   "date": "2021-02-20",
+   "type": "book-chapter",
+   "venue": "The minerals, metals & materials series",
+   "detail": "71–72",
+   "authors": [
+    {
+     "name": "Aeriel D. Murphy-Leonard",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "A.J. Beaudoin",
+     "me": false
+    },
+    {
+     "name": "Matthew P. Miller",
+     "me": false
+    },
+    {
+     "name": "John E. Allison",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3028595475",
+   "doi": "https://doi.org/10.1016/j.matchar.2021.110943",
+   "title": "Grain-resolved temperature-dependent anisotropy in hexagonal Ti-7Al revealed by synchrotron X-ray diffraction",
+   "year": 2021,
+   "date": "2021-02-19",
+   "type": "article",
+   "venue": "Materials Characterization",
+   "detail": "174, 110943",
+   "authors": [
+    {
+     "name": "Rachel E. Lim",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Donald E. Boyce",
+     "me": false
+    },
+    {
+     "name": "Joel V. Bernier",
+     "me": false
+    },
+    {
+     "name": "Paul A. Shade",
+     "me": false
+    },
+    {
+     "name": "Anthony D. Rollett",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3127112156",
+   "doi": "https://doi.org/10.1016/j.ijplas.2021.102947",
+   "title": "Elastoplastic transition in a metastable β-Titanium alloy, Timetal-18 – An in-situ synchrotron X-ray diffraction study",
+   "year": 2021,
+   "date": "2021-02-07",
+   "type": "article",
+   "venue": "International Journal of Plasticity",
+   "detail": "139, 102947",
+   "authors": [
+    {
+     "name": "Jishnu J. Bhattacharyya",
+     "me": false
+    },
+    {
+     "name": "Sriramya Duddukuri Nair",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Vahid Tari",
+     "me": false
+    },
+    {
+     "name": "Ricardo A. Lebensohn",
+     "me": false
+    },
+    {
+     "name": "Anthony D. Rollett",
+     "me": false
+    },
+    {
+     "name": "Sean R. Agnew",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3126391977",
+   "doi": "https://doi.org/10.1080/08940886.2020.1841491",
+   "title": "“Cartography” in 7-Dimensions at CHESS: Mapping of Structure in Real Space, Reciprocal Space, and Time Using High-Energy X-rays",
+   "year": 2020,
+   "date": "2020-12-01",
+   "type": "article",
+   "venue": "Synchrotron Radiation News",
+   "detail": "33 (6), 11–16",
+   "authors": [
+    {
+     "name": "Kelly E. Nygren",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Jacob P. C. Ruff",
+     "me": false
+    },
+    {
+     "name": "Elke Arenholz",
+     "me": false
+    },
+    {
+     "name": "Joel Donald Brock",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3112226903",
+   "doi": "https://doi.org/10.1007/s40192-020-00196-y",
+   "title": "Informing Mechanical Model Development Using Lower-Dimensional Descriptions of Lattice Distortion",
+   "year": 2020,
+   "date": "2020-12-01",
+   "type": "article",
+   "venue": "Integrating materials and manufacturing innovation",
+   "detail": "9 (4), 459–471",
+   "authors": [
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Gideon H. Schmidt",
+     "me": false
+    },
+    {
+     "name": "Andy D. Borum",
+     "me": false
+    },
+    {
+     "name": "Timothy J. H. Long",
+     "me": false
+    },
+    {
+     "name": "A.J. Beaudoin",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3096437518",
+   "doi": "https://doi.org/10.1007/s11837-020-04443-7",
+   "title": "A Finite Energy Bandwidth-Based Diffraction Simulation Framework for Thermal Processing Applications",
+   "year": 2020,
+   "date": "2020-10-27",
+   "type": "article",
+   "venue": "JOM",
+   "detail": "72 (12), 4539–4550",
+   "authors": [
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Kevontrez Kyvon Jones",
+     "me": false
+    },
+    {
+     "name": "Joel V. Bernier",
+     "me": false
+    },
+    {
+     "name": "Thien Q. Phan",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3097824662",
+   "doi": "https://doi.org/10.1016/j.ijplas.2020.102887",
+   "title": "Comparative assessment of backstress models using high-energy X-ray diffraction microscopy experiments and crystal plasticity finite element simulations",
+   "year": 2020,
+   "date": "2020-10-26",
+   "type": "article",
+   "venue": "International Journal of Plasticity",
+   "detail": "136, 102887",
+   "authors": [
+    {
+     "name": "Ritwik Bandyopadhyay",
+     "me": false
+    },
+    {
+     "name": "Sven E. Gustafson",
+     "me": false
+    },
+    {
+     "name": "Kartik Kapoor",
+     "me": false
+    },
+    {
+     "name": "Diwakar Naragani",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Michael D. Sangid",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3093384134",
+   "doi": "https://doi.org/10.1016/j.scriptamat.2020.10.004",
+   "title": "Dynamic recovery observed in distinct grains within a polycrystalline nickel-based superalloy during cyclic high temperature fatigue via high energy X-ray diffraction microscopy",
+   "year": 2020,
+   "date": "2020-10-12",
+   "type": "article",
+   "venue": "Scripta Materialia",
+   "detail": "192, 37–42",
+   "authors": [
+    {
+     "name": "Sven E. Gustafson",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Paul A. Shade",
+     "me": false
+    },
+    {
+     "name": "Michael D. Sangid",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3091665808",
+   "doi": "https://doi.org/10.48550/arxiv.2010.00111",
+   "title": "Three-Dimensional In Situ Texture Development and Plasticity Accumulation in the Cyclic Loading of an alpha-Ti Alloy",
+   "year": 2020,
+   "date": "2020-09-30",
+   "type": "preprint",
+   "venue": "arXiv",
+   "detail": "",
+   "authors": [
+    {
+     "name": "Rachel E. Lim",
+     "me": false
+    },
+    {
+     "name": "Joel V. Bernier",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Paul A. Shade",
+     "me": false
+    },
+    {
+     "name": "Anthony D. Rollett",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3045328985",
+   "doi": "https://doi.org/10.1016/j.actamat.2020.07.050",
+   "title": "In-situ high energy X-ray diffraction study of the elastic response of a metastable β-titanium alloy",
+   "year": 2020,
+   "date": "2020-07-23",
+   "type": "article",
+   "venue": "Acta Materialia",
+   "detail": "197, 300–308",
+   "authors": [
+    {
+     "name": "Jishnu J. Bhattacharyya",
+     "me": false
+    },
+    {
+     "name": "Sriramya Duddukuri Nair",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Vahid Tari",
+     "me": false
+    },
+    {
+     "name": "Anthony D. Rollett",
+     "me": false
+    },
+    {
+     "name": "Sean R. Agnew",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3040456466",
+   "doi": "https://doi.org/10.1007/s11661-020-05888-w",
+   "title": "Understanding Micromechanical Material Behavior Using Synchrotron X-rays and In Situ Loading",
+   "year": 2020,
+   "date": "2020-06-30",
+   "type": "article",
+   "venue": "Metallurgical and Materials Transactions A",
+   "detail": "51 (9), 4360–4376",
+   "authors": [
+    {
+     "name": "Matthew P. Miller",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "A.J. Beaudoin",
+     "me": false
+    },
+    {
+     "name": "Kelly E. Nygren",
+     "me": false
+    },
+    {
+     "name": "Dalton Shadle",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3037715242",
+   "doi": "https://doi.org/10.1038/s41467-020-16894-2",
+   "title": "Quantifying microscale drivers for fatigue failure via coupled synchrotron X-ray characterization and simulations",
+   "year": 2020,
+   "date": "2020-06-24",
+   "type": "article",
+   "venue": "Nature Communications",
+   "detail": "11 (1), 3189",
+   "authors": [
+    {
+     "name": "Sven E. Gustafson",
+     "me": false
+    },
+    {
+     "name": "Wolfgang Ludwig",
+     "me": false
+    },
+    {
+     "name": "Paul A. Shade",
+     "me": false
+    },
+    {
+     "name": "Diwakar Naragani",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Phil Cook",
+     "me": false
+    },
+    {
+     "name": "Can Yildirim",
+     "me": false
+    },
+    {
+     "name": "C. Detlefs",
+     "me": false
+    },
+    {
+     "name": "Michael D. Sangid",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3035825874",
+   "doi": "https://doi.org/10.1016/j.mtla.2020.100795",
+   "title": "Estimation of anisotropic elastic moduli from high energy X-Ray data and finite element simulations",
+   "year": 2020,
+   "date": "2020-06-18",
+   "type": "article",
+   "venue": "Materialia",
+   "detail": "12, 100795",
+   "authors": [
+    {
+     "name": "Donald E. Boyce",
+     "me": false
+    },
+    {
+     "name": "Paul A. Shade",
+     "me": false
+    },
+    {
+     "name": "William D. Musinski",
+     "me": false
+    },
+    {
+     "name": "Mark Obstalecki",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Joel V. Bernier",
+     "me": false
+    },
+    {
+     "name": "Todd J. Turner",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3026216443",
+   "doi": "https://doi.org/10.1016/j.actamat.2020.05.019",
+   "title": "Heterogeneity and inelasticity of deformation in a notched martensitic NiTi shape memory alloy specimen",
+   "year": 2020,
+   "date": "2020-05-22",
+   "type": "article",
+   "venue": "Acta Materialia",
+   "detail": "194, 49–59",
+   "authors": [
+    {
+     "name": "Partha P. Paul",
+     "me": false
+    },
+    {
+     "name": "Harshad M. Paranjape",
+     "me": false
+    },
+    {
+     "name": "Behnam Amin-Ahmadi",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Yuriy Ivanovich Chumlyakov",
+     "me": false
+    },
+    {
+     "name": "L. Catherine Brinson",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3024280320",
+   "doi": "https://doi.org/10.1016/j.matchar.2020.110366",
+   "title": "An algorithm for resolving intragranular orientation fields using coupled far-field and near-field high energy X-ray diffraction microscopy",
+   "year": 2020,
+   "date": "2020-05-10",
+   "type": "article",
+   "venue": "Materials Characterization",
+   "detail": "165, 110366",
+   "authors": [
+    {
+     "name": "Kelly E. Nygren",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Joel V. Bernier",
+     "me": false
+    },
+    {
+     "name": "Matthew P. Miller",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3002388359",
+   "doi": "https://doi.org/10.1016/j.cemconres.2020.105989",
+   "title": "Dissolution and initial hydration behavior of tricalcium aluminate in low activity sulfate solutions",
+   "year": 2020,
+   "date": "2020-01-23",
+   "type": "article",
+   "venue": "Cement and Concrete Research",
+   "detail": "130, 105989",
+   "authors": [
+    {
+     "name": "Alexander S. Brand",
+     "me": false
+    },
+    {
+     "name": "Steven B. Feldman",
+     "me": false
+    },
+    {
+     "name": "Paul E. Stutzman",
+     "me": false
+    },
+    {
+     "name": "Anton V. Ievlev",
+     "me": false
+    },
+    {
+     "name": "Matthias Lorenz",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Sriramya Duddukuri Nair",
+     "me": false
+    },
+    {
+     "name": "Justin M. Gorham",
+     "me": false
+    },
+    {
+     "name": "Jeffrey W. Bullard",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2991912314",
+   "doi": "https://doi.org/10.1038/s41598-019-54724-8",
+   "title": "Micromechanical Response of Crystalline Phases in Alternate Cementitious Materials using 3-Dimensional X-ray Techniques",
+   "year": 2019,
+   "date": "2019-12-05",
+   "type": "article",
+   "venue": "Scientific Reports",
+   "detail": "9 (1), 18456",
+   "authors": [
+    {
+     "name": "Sriramya Duddukuri Nair",
+     "me": false
+    },
+    {
+     "name": "Kelly E. Nygren",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2981050766",
+   "doi": "https://doi.org/10.2139/ssrn.3421328",
+   "title": "Unsupervised Learning of Dislocation Motion",
+   "year": 2019,
+   "date": "2019-10-14",
+   "type": "article",
+   "venue": "Acta Materialia",
+   "detail": "181, 510–518",
+   "authors": [
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Thien Q. Phan",
+     "me": false
+    },
+    {
+     "name": "Jordan S. Weaver",
+     "me": false
+    },
+    {
+     "name": "Austin R. Benson",
+     "me": false
+    },
+    {
+     "name": "A.J. Beaudoin",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2979298815",
+   "doi": "https://doi.org/10.1007/s11837-019-03826-9",
+   "title": "Combining Fractography with High-Energy x-Ray Diffraction to Study Fatigue Crack Growth in Ti-6Al-4V",
+   "year": 2019,
+   "date": "2019-10-10",
+   "type": "article",
+   "venue": "JOM",
+   "detail": "72 (1), 91–100",
+   "authors": [
+    {
+     "name": "Adam L. Pilchak",
+     "me": false
+    },
+    {
+     "name": "A.J. Beaudoin",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Kamalika Chatterjee",
+     "me": false
+    },
+    {
+     "name": "Kenneth E. Swartz",
+     "me": false
+    },
+    {
+     "name": "Chris Budrow",
+     "me": false
+    },
+    {
+     "name": "N. C. Levkulich",
+     "me": false
+    },
+    {
+     "name": "Vikas Sinha",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W3013521022",
+   "doi": null,
+   "title": "More than Crystal Plasticity: Multiphysics in DAMASK",
+   "year": 2019,
+   "date": "2019-10-02",
+   "type": "article",
+   "venue": "",
+   "detail": "",
+   "authors": [
+    {
+     "name": "Philip Eisenlohr",
+     "me": false
+    },
+    {
+     "name": "Aritra Chakraborty",
+     "me": false
+    },
+    {
+     "name": "Pratheek Shanthraj",
+     "me": false
+    },
+    {
+     "name": "Martin Diehl",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Thomas R. Bieler",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2974168294",
+   "doi": "https://doi.org/10.1007/s11837-019-03774-4",
+   "title": "In Situ X-ray Tomography and 3D X-ray Diffraction Measurements of Cemented Granular Materials",
+   "year": 2019,
+   "date": "2019-09-18",
+   "type": "article",
+   "venue": "JOM",
+   "detail": "72 (1), 18–27",
+   "authors": [
+    {
+     "name": "Chongpu Zhai",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Ryan Hurley",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2973837432",
+   "doi": "https://doi.org/10.1007/s11837-019-03743-x",
+   "title": "Heterogeneous Internal Strain Evolution in Commercial Purity Titanium Due to Anisotropic Coefficients of Thermal Expansion",
+   "year": 2019,
+   "date": "2019-09-17",
+   "type": "article",
+   "venue": "JOM",
+   "detail": "72 (1), 39–47",
+   "authors": [
+    {
+     "name": "Zebang Zheng",
+     "me": false
+    },
+    {
+     "name": "Philip Eisenlohr",
+     "me": false
+    },
+    {
+     "name": "Thomas R. Bieler",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Fionn P.E. Dunne",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2973393073",
+   "doi": "https://doi.org/10.1007/s11837-019-03706-2",
+   "title": "Automated Grain Yield Behavior Classification",
+   "year": 2019,
+   "date": "2019-09-16",
+   "type": "article",
+   "venue": "JOM",
+   "detail": "71 (10), 3513–3520",
+   "authors": [
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Jakob Kaminsky",
+     "me": false
+    },
+    {
+     "name": "Wesley A. Tayon",
+     "me": false
+    },
+    {
+     "name": "Kelly E. Nygren",
+     "me": false
+    },
+    {
+     "name": "A.J. Beaudoin",
+     "me": false
+    },
+    {
+     "name": "Austin R. Benson",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2995032469",
+   "doi": "https://doi.org/10.1088/1757-899x/580/1/012017",
+   "title": "Using synchrotron radiation to improve understanding of deformation of polycrystalline metals by measuring, modelling and publishing 4D information",
+   "year": 2019,
+   "date": "2019-08-01",
+   "type": "conference-paper",
+   "venue": "IOP Conference Series Materials Science and Engineering",
+   "detail": "580 (1), 012017",
+   "authors": [
+    {
+     "name": "Duncan A. Greeley",
+     "me": false
+    },
+    {
+     "name": "Mohammadreza Yaghoobi",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Veera Sundararaghavan",
+     "me": false
+    },
+    {
+     "name": "John E. Allison",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2995615047",
+   "doi": "https://doi.org/10.1088/1757-899x/580/1/012018",
+   "title": "Sub-grain orientation resolution during continuous loading using only far-field HEDM",
+   "year": 2019,
+   "date": "2019-08-01",
+   "type": "conference-paper",
+   "venue": "IOP Conference Series Materials Science and Engineering",
+   "detail": "580 (1), 012018",
+   "authors": [
+    {
+     "name": "Kelly E. Nygren",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Matthew P. Miller",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2965395008",
+   "doi": "https://doi.org/10.1017/s1431927619002587",
+   "title": "Three-Dimensional in situ Reconstructions of Microstructures with Bimodal Grain Size Distributions",
+   "year": 2019,
+   "date": "2019-08-01",
+   "type": "article",
+   "venue": "Microscopy and Microanalysis",
+   "detail": "25 (S2), 370–371",
+   "authors": [
+    {
+     "name": "Ashley Bucsek",
+     "me": false
+    },
+    {
+     "name": "Lee Casalena",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Partha P. Paul",
+     "me": false
+    },
+    {
+     "name": "Yuriy Ivanovich Chumlyakov",
+     "me": false
+    },
+    {
+     "name": "Michael J. Mills",
+     "me": false
+    },
+    {
+     "name": "Aaron P. Stebner",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2966370410",
+   "doi": "https://doi.org/10.1007/s40192-019-00149-0",
+   "title": "Elastic Residual Strain and Stress Measurements and Corresponding Part Deflections of 3D Additive Manufacturing Builds of IN625 AM-Bench Artifacts Using Neutron Diffraction, Synchrotron X-Ray Diffraction, and Contour Method",
+   "year": 2019,
+   "date": "2019-07-29",
+   "type": "article",
+   "venue": "Integrating materials and manufacturing innovation",
+   "detail": "8 (3), 318–334",
+   "authors": [
+    {
+     "name": "Thien Q. Phan",
+     "me": false
+    },
+    {
+     "name": "Maria Strantza",
+     "me": false
+    },
+    {
+     "name": "Michael R. Hill",
+     "me": false
+    },
+    {
+     "name": "Thomas H. Gnaupel-Herold",
+     "me": false
+    },
+    {
+     "name": "Jarred C. Heigel",
+     "me": false
+    },
+    {
+     "name": "Christopher R. D’Elia",
+     "me": false
+    },
+    {
+     "name": "Adrian T. DeWald",
+     "me": false
+    },
+    {
+     "name": "Bjørn Clausen",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "J. Y. Peter Ko",
+     "me": false
+    },
+    {
+     "name": "Donald W. Brown",
+     "me": false
+    },
+    {
+     "name": "Lyle E. Levine",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2965158074",
+   "doi": "https://doi.org/10.1007/s11837-019-03692-5",
+   "title": "In-Situ Grain Resolved Stress Characterization During Damage Initiation in Cu-10%W Alloy",
+   "year": 2019,
+   "date": "2019-07-29",
+   "type": "article",
+   "venue": "JOM",
+   "detail": "72 (1), 48–56",
+   "authors": [
+    {
+     "name": "Reeju Pokharel",
+     "me": false
+    },
+    {
+     "name": "Ricardo A. Lebensohn",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Timothy L. Ickes",
+     "me": false
+    },
+    {
+     "name": "Bjørn Clausen",
+     "me": false
+    },
+    {
+     "name": "Donald W. Brown",
+     "me": false
+    },
+    {
+     "name": "Ching‐Fong Chen",
+     "me": false
+    },
+    {
+     "name": "Darren S. Dale",
+     "me": false
+    },
+    {
+     "name": "Joel V. Bernier",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2963140926",
+   "doi": "https://doi.org/10.1016/j.cossms.2019.07.002",
+   "title": "Exploring new links between crystal plasticity models and high-energy X-ray diffraction microscopy",
+   "year": 2019,
+   "date": "2019-07-19",
+   "type": "review",
+   "venue": "Current Opinion in Solid State and Materials Science",
+   "detail": "23 (5), 100763",
+   "authors": [
+    {
+     "name": "Paul A. Shade",
+     "me": false
+    },
+    {
+     "name": "William D. Musinski",
+     "me": false
+    },
+    {
+     "name": "Mark Obstalecki",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "A.J. Beaudoin",
+     "me": false
+    },
+    {
+     "name": "Joel V. Bernier",
+     "me": false
+    },
+    {
+     "name": "Todd J. Turner",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2944217788",
+   "doi": "https://doi.org/10.1016/j.msea.2019.05.017",
+   "title": "Micromechanical response quantification using high-energy X-rays during phase transformations in additively manufactured 17-4 stainless steel",
+   "year": 2019,
+   "date": "2019-05-10",
+   "type": "article",
+   "venue": "Materials Science and Engineering A",
+   "detail": "759, 565–573",
+   "authors": [
+    {
+     "name": "Thien Q. Phan",
+     "me": false
+    },
+    {
+     "name": "Felix Hoyean Kim",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2940535013",
+   "doi": "https://doi.org/10.1016/j.actamat.2019.04.030",
+   "title": "In-situ study of planar slip in a commercial aluminum-lithium alloy using high energy X-ray diffraction microscopy",
+   "year": 2019,
+   "date": "2019-04-25",
+   "type": "article",
+   "venue": "Acta Materialia",
+   "detail": "173, 231–241",
+   "authors": [
+    {
+     "name": "Wesley A. Tayon",
+     "me": false
+    },
+    {
+     "name": "Kelly E. Nygren",
+     "me": false
+    },
+    {
+     "name": "Roy E. Crooks",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2938551599",
+   "doi": "https://doi.org/10.1016/j.ijfatigue.2019.04.011",
+   "title": "Quantification of cyclic twinning-detwinning behavior during low-cycle fatigue of pure magnesium using high energy X-ray diffraction",
+   "year": 2019,
+   "date": "2019-04-08",
+   "type": "article",
+   "venue": "International Journal of Fatigue",
+   "detail": "125, 314–323",
+   "authors": [
+    {
+     "name": "Aeriel D. Murphy-Leonard",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "A.J. Beaudoin",
+     "me": false
+    },
+    {
+     "name": "Matthew P. Miller",
+     "me": false
+    },
+    {
+     "name": "John E. Allison",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2930390648",
+   "doi": "https://doi.org/10.1016/j.jmps.2019.04.003",
+   "title": "Utilizing a novel lattice orientation based stress characterization method to study stress fields of shear bands",
+   "year": 2019,
+   "date": "2019-04-01",
+   "type": "article",
+   "venue": "Journal of the Mechanics and Physics of Solids",
+   "detail": "128, 105–116",
+   "authors": [
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "A.J. Beaudoin",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2922204388",
+   "doi": "https://doi.org/10.1016/j.ijsolstr.2019.03.015",
+   "title": "An in-situ study of stress evolution and fracture growth during compression of concrete",
+   "year": 2019,
+   "date": "2019-03-14",
+   "type": "article",
+   "venue": "International Journal of Solids and Structures",
+   "detail": "168, 26–40",
+   "authors": [
+    {
+     "name": "Ryan Hurley",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2922385556",
+   "doi": "https://doi.org/10.1007/s11661-019-05164-6",
+   "title": "Dissolution of the Alpha Phase in Ti-6Al-4V During Isothermal and Continuous Heat Treatment",
+   "year": 2019,
+   "date": "2019-03-08",
+   "type": "article",
+   "venue": "Metallurgical and Materials Transactions A",
+   "detail": "50 (5), 2356–2370",
+   "authors": [
+    {
+     "name": "Sheldon Lee Semiatin",
+     "me": false
+    },
+    {
+     "name": "Mark Obstalecki",
+     "me": false
+    },
+    {
+     "name": "Eric J. Payton",
+     "me": false
+    },
+    {
+     "name": "Adam L. Pilchak",
+     "me": false
+    },
+    {
+     "name": "Paul A. Shade",
+     "me": false
+    },
+    {
+     "name": "N. C. Levkulich",
+     "me": false
+    },
+    {
+     "name": "J. M. Shank",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Fuya Zhang",
+     "me": false
+    },
+    {
+     "name": "Jaimie S. Tiley",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2910881724",
+   "doi": "https://doi.org/10.1063/1.5057713",
+   "title": "In situ X-ray imaging of heterogeneity in dynamic compaction of granular media",
+   "year": 2019,
+   "date": "2019-01-11",
+   "type": "article",
+   "venue": "Journal of Applied Physics",
+   "detail": "125 (2), 025902",
+   "authors": [
+    {
+     "name": "Ryan Crum",
+     "me": false
+    },
+    {
+     "name": "Michael A. Homel",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Eric B. Herbold",
+     "me": false
+    },
+    {
+     "name": "Douglas S. Miller",
+     "me": false
+    },
+    {
+     "name": "Jonathan F. Lind",
+     "me": false
+    },
+    {
+     "name": "Brian J. Jensen",
+     "me": false
+    },
+    {
+     "name": "Adam J. Iverson",
+     "me": false
+    },
+    {
+     "name": "Minta Akin",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W4255201832",
+   "doi": "https://doi.org/10.1063/1.5068756.1",
+   "title": "10.1063/1.5068756.1",
+   "year": 2019,
+   "date": "2019-01-07",
+   "type": "dataset",
+   "venue": "Default Digital Object Group",
+   "detail": "",
+   "authors": [
+    {
+     "name": "Kamalika Chatterjee",
+     "me": false
+    },
+    {
+     "name": "A. J. Beaudoin1,2,",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "P. A. Shade3,",
+     "me": false
+    },
+    {
+     "name": "H. T. Philipp4,",
+     "me": false
+    },
+    {
+     "name": "Mark W. Täte",
+     "me": false
+    },
+    {
+     "name": "S. M. Gruner2,4,5,",
+     "me": false
+    },
+    {
+     "name": "P. Kenesei6, and",
+     "me": false
+    },
+    {
+     "name": "J.-S. Park6",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2897663521",
+   "doi": "https://doi.org/10.1016/j.scriptamat.2018.11.043",
+   "title": "Three-dimensional in situ characterization of phase transformation induced austenite grain refinement in nickel-titanium",
+   "year": 2019,
+   "date": "2019-01-04",
+   "type": "article",
+   "venue": "Scripta Materialia",
+   "detail": "162, 361–366",
+   "authors": [
+    {
+     "name": "Ashley Bucsek",
+     "me": false
+    },
+    {
+     "name": "Lee Casalena",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Partha P. Paul",
+     "me": false
+    },
+    {
+     "name": "Yuriy Ivanovich Chumlyakov",
+     "me": false
+    },
+    {
+     "name": "Michael J. Mills",
+     "me": false
+    },
+    {
+     "name": "Aaron P. Stebner",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2909700950",
+   "doi": "https://doi.org/10.1063/1.5068756",
+   "title": "Intermittent plasticity in individual grains: A study using high energy x-ray diffraction",
+   "year": 2019,
+   "date": "2019-01-01",
+   "type": "article",
+   "venue": "Structural Dynamics",
+   "detail": "6 (1), 014501",
+   "authors": [
+    {
+     "name": "Kamalika Chatterjee",
+     "me": false
+    },
+    {
+     "name": "A.J. Beaudoin",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Paul A. Shade",
+     "me": false
+    },
+    {
+     "name": "Hugh T. Philipp",
+     "me": false
+    },
+    {
+     "name": "Mark W. Täte",
+     "me": false
+    },
+    {
+     "name": "Sol Michael Gruner",
+     "me": false
+    },
+    {
+     "name": "Péter Kenesei",
+     "me": false
+    },
+    {
+     "name": "Jun‐Sang Park",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2895730273",
+   "doi": "https://doi.org/10.1016/j.jmps.2018.12.003",
+   "title": "Ferroelastic twin reorientation mechanisms in shape memory alloys elucidated with 3D X-ray microscopy",
+   "year": 2018,
+   "date": "2018-12-06",
+   "type": "article",
+   "venue": "Journal of the Mechanics and Physics of Solids",
+   "detail": "124, 897–928",
+   "authors": [
+    {
+     "name": "Ashley Bucsek",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Lee Casalena",
+     "me": false
+    },
+    {
+     "name": "Yuriy Ivanovich Chumlyakov",
+     "me": false
+    },
+    {
+     "name": "Michael J. Mills",
+     "me": false
+    },
+    {
+     "name": "Aaron P. Stebner",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2893566537",
+   "doi": "https://doi.org/10.1016/j.msea.2018.09.083",
+   "title": "In situ tensile study of PM-HIP and wrought 316 L stainless steel and Inconel 625 alloys with high energy diffraction microscopy",
+   "year": 2018,
+   "date": "2018-09-25",
+   "type": "article",
+   "venue": "Materials Science and Engineering A",
+   "detail": "738, 380–388",
+   "authors": [
+    {
+     "name": "Donna Post Guillen",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "E. Getto",
+     "me": false
+    },
+    {
+     "name": "Janelle P. Wharry",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2842489228",
+   "doi": "https://doi.org/10.1029/2018gl077996",
+   "title": "In Situ Observations of Phase Changes in Shock Compressed Forsterite",
+   "year": 2018,
+   "date": "2018-08-17",
+   "type": "article",
+   "venue": "Geophysical Research Letters",
+   "detail": "45 (16), 8129–8135",
+   "authors": [
+    {
+     "name": "M. Newman",
+     "me": false
+    },
+    {
+     "name": "Richard G. Kraus",
+     "me": false
+    },
+    {
+     "name": "Minta Akin",
+     "me": false
+    },
+    {
+     "name": "Joel V. Bernier",
+     "me": false
+    },
+    {
+     "name": "A. M. Dillman",
+     "me": false
+    },
+    {
+     "name": "Michael A. Homel",
+     "me": false
+    },
+    {
+     "name": "S. Lee",
+     "me": false
+    },
+    {
+     "name": "Jonathan F. Lind",
+     "me": false
+    },
+    {
+     "name": "J. L. Mosenfelder",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Nicholas W. Sinclair",
+     "me": false
+    },
+    {
+     "name": "Paul D. Asimow",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2887601376",
+   "doi": "https://doi.org/10.1016/j.matlet.2018.07.141",
+   "title": "Coupled experimental and computational study of residual stresses in additively manufactured Ti-6Al-4V components",
+   "year": 2018,
+   "date": "2018-07-30",
+   "type": "article",
+   "venue": "Materials Letters",
+   "detail": "231, 221–224",
+   "authors": [
+    {
+     "name": "Maria Strantza",
+     "me": false
+    },
+    {
+     "name": "Rishi K. Ganeriwala",
+     "me": false
+    },
+    {
+     "name": "Bjørn Clausen",
+     "me": false
+    },
+    {
+     "name": "Thien Q. Phan",
+     "me": false
+    },
+    {
+     "name": "Lyle E. Levine",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Wayne E. King",
+     "me": false
+    },
+    {
+     "name": "N.E. Hodge",
+     "me": false
+    },
+    {
+     "name": "Donald W. Brown",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2809823381",
+   "doi": "https://doi.org/10.1107/s1600576718006957",
+   "title": "Characterization of the crystal structure, kinematics, stresses and rotations in angular granular quartz during compaction",
+   "year": 2018,
+   "date": "2018-06-28",
+   "type": "article",
+   "venue": "Journal of Applied Crystallography",
+   "detail": "51 (4), 1021–1034",
+   "authors": [
+    {
+     "name": "Ryan Hurley",
+     "me": false
+    },
+    {
+     "name": "Eric B. Herbold",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2810017565",
+   "doi": "https://doi.org/10.1016/j.mtla.2018.06.008",
+   "title": "Evolution of local lattice distortion under irradiation in medium- and high-entropy alloys",
+   "year": 2018,
+   "date": "2018-06-27",
+   "type": "article",
+   "venue": "Materialia",
+   "detail": "2, 73–81",
+   "authors": [
+    {
+     "name": "Y. Tong",
+     "me": false
+    },
+    {
+     "name": "Gihan Velişa",
+     "me": false
+    },
+    {
+     "name": "Shijun Zhao",
+     "me": false
+    },
+    {
+     "name": "Wei Hua Guo",
+     "me": false
+    },
+    {
+     "name": "Tengfei Yang",
+     "me": false
+    },
+    {
+     "name": "Ke Jin",
+     "me": false
+    },
+    {
+     "name": "Chenyang Lu",
+     "me": false
+    },
+    {
+     "name": "Hongbin Bei",
+     "me": false
+    },
+    {
+     "name": "J. Y. Peter Ko",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Yanwen Zhang",
+     "me": false
+    },
+    {
+     "name": "L. Wang",
+     "me": false
+    },
+    {
+     "name": "Fuxiang Zhang",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2808384575",
+   "doi": "https://doi.org/10.1080/21663831.2018.1478332",
+   "title": "Chemical complexity induced local structural distortion in NiCoFeMnCr high-entropy alloy",
+   "year": 2018,
+   "date": "2018-06-16",
+   "type": "article",
+   "venue": "Materials Research Letters",
+   "detail": "6 (8), 450–455",
+   "authors": [
+    {
+     "name": "Fuxiang Zhang",
+     "me": false
+    },
+    {
+     "name": "Yang Tong",
+     "me": false
+    },
+    {
+     "name": "Ke Jin",
+     "me": false
+    },
+    {
+     "name": "Hongbin Bei",
+     "me": false
+    },
+    {
+     "name": "William J. Weber",
+     "me": false
+    },
+    {
+     "name": "Ashfia Huq",
+     "me": false
+    },
+    {
+     "name": "Antonio Lanzirotti",
+     "me": false
+    },
+    {
+     "name": "Matthew G. Newville",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "J. Y. Peter Ko",
+     "me": false
+    },
+    {
+     "name": "Yanwen Zhang",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2804613653",
+   "doi": "https://doi.org/10.1016/j.matdes.2018.05.056",
+   "title": "Local lattice distortion in NiCoCr, FeCoNiCr and FeCoNiCrMn concentrated alloys investigated by synchrotron X-ray diffraction",
+   "year": 2018,
+   "date": "2018-05-26",
+   "type": "article",
+   "venue": "Materials & Design",
+   "detail": "155, 1–7",
+   "authors": [
+    {
+     "name": "Y. Tong",
+     "me": false
+    },
+    {
+     "name": "Ke Jin",
+     "me": false
+    },
+    {
+     "name": "Hongbin Bei",
+     "me": false
+    },
+    {
+     "name": "J. Y. Peter Ko",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Yanwen Zhang",
+     "me": false
+    },
+    {
+     "name": "Fuxiang Zhang",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2804239360",
+   "doi": "https://doi.org/10.1002/adem.201800046",
+   "title": "Structure‐Property Relationships of a High Strength Superelastic NiTi–1Hf Alloy",
+   "year": 2018,
+   "date": "2018-05-15",
+   "type": "article",
+   "venue": "Advanced Engineering Materials",
+   "detail": "20 (9), 1800046",
+   "authors": [
+    {
+     "name": "Lee Casalena",
+     "me": false
+    },
+    {
+     "name": "Ashley Bucsek",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Garrison M. Hommer",
+     "me": false
+    },
+    {
+     "name": "Glen S. Bigelow",
+     "me": false
+    },
+    {
+     "name": "Mark Obstalecki",
+     "me": false
+    },
+    {
+     "name": "R.D. Noebe",
+     "me": false
+    },
+    {
+     "name": "Michael J. Mills",
+     "me": false
+    },
+    {
+     "name": "Aaron P. Stebner",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2783050788",
+   "doi": "https://doi.org/10.1016/j.actamat.2017.12.046",
+   "title": "Analyzing shear band formation with high resolution X-ray diffraction",
+   "year": 2018,
+   "date": "2018-01-10",
+   "type": "article",
+   "venue": "Acta Materialia",
+   "detail": "147, 133–148",
+   "authors": [
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Mark Obstalecki",
+     "me": false
+    },
+    {
+     "name": "Jun‐Sang Park",
+     "me": false
+    },
+    {
+     "name": "Matthew P. Miller",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2729769923",
+   "doi": "https://doi.org/10.1063/1.5045037",
+   "title": "Simulations and experiments of dynamic granular compaction in non-ideal geometries",
+   "year": 2018,
+   "date": "2018-01-01",
+   "type": "conference-paper",
+   "venue": "AIP conference proceedings",
+   "detail": "1979, 180004",
+   "authors": [
+    {
+     "name": "Michael A. Homel",
+     "me": false
+    },
+    {
+     "name": "Eric B. Herbold",
+     "me": false
+    },
+    {
+     "name": "Jonathan F. Lind",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Ryan Crum",
+     "me": false
+    },
+    {
+     "name": "Ryan Hurley",
+     "me": false
+    },
+    {
+     "name": "Minta Akin",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2771733934",
+   "doi": "https://doi.org/10.1016/j.jmps.2017.12.007",
+   "title": "In situ grain fracture mechanics during uniaxial compaction of granular solids",
+   "year": 2017,
+   "date": "2017-12-16",
+   "type": "article",
+   "venue": "Journal of the Mechanics and Physics of Solids",
+   "detail": "112, 273–290",
+   "authors": [
+    {
+     "name": "Ryan Hurley",
+     "me": false
+    },
+    {
+     "name": "Jonathan F. Lind",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Minta Akin",
+     "me": false
+    },
+    {
+     "name": "Eric B. Herbold",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2753145915",
+   "doi": "https://doi.org/10.1016/j.scriptamat.2017.08.029",
+   "title": "Measuring Ti-7Al slip system strengths at elevated temperature using high-energy X-ray diffraction",
+   "year": 2017,
+   "date": "2017-08-29",
+   "type": "article",
+   "venue": "Scripta Materialia",
+   "detail": "142, 96–100",
+   "authors": [
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Joel V. Bernier",
+     "me": false
+    },
+    {
+     "name": "Darren S. Dale",
+     "me": false
+    },
+    {
+     "name": "J. Y. Peter Ko",
+     "me": false
+    },
+    {
+     "name": "Todd J. Turner",
+     "me": false
+    },
+    {
+     "name": "Basil Blank",
+     "me": false
+    },
+    {
+     "name": "Paul A. Shade",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2737263293",
+   "doi": "https://doi.org/10.1103/physreve.96.012905",
+   "title": "Linking initial microstructure and local response during quasistatic granular compaction",
+   "year": 2017,
+   "date": "2017-07-24",
+   "type": "article",
+   "venue": "Physical review. E",
+   "detail": "96 (1), 012905",
+   "authors": [
+    {
+     "name": "Ryan Hurley",
+     "me": false
+    },
+    {
+     "name": "Jonathan F. Lind",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Michael A. Homel",
+     "me": false
+    },
+    {
+     "name": "Minta Akin",
+     "me": false
+    },
+    {
+     "name": "Eric B. Herbold",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2737663510",
+   "doi": "https://doi.org/10.48550/arxiv.1707.07745",
+   "title": "Probing local lattice distortion in medium- and high-entropy alloys",
+   "year": 2017,
+   "date": "2017-07-24",
+   "type": "preprint",
+   "venue": "arXiv",
+   "detail": "",
+   "authors": [
+    {
+     "name": "Y. Tong",
+     "me": false
+    },
+    {
+     "name": "Gihan Velişa",
+     "me": false
+    },
+    {
+     "name": "Tengfei Yang",
+     "me": false
+    },
+    {
+     "name": "Ke Jin",
+     "me": false
+    },
+    {
+     "name": "Chenyang Lu",
+     "me": false
+    },
+    {
+     "name": "Hongbin Bei",
+     "me": false
+    },
+    {
+     "name": "J. Y. Peter Ko",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Rong Huang",
+     "me": false
+    },
+    {
+     "name": "Yanwen Zhang",
+     "me": false
+    },
+    {
+     "name": "L. Wang",
+     "me": false
+    },
+    {
+     "name": "Fuxiang Zhang",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2732759444",
+   "doi": null,
+   "title": "Phase transitions in shocked porous quartz",
+   "year": 2017,
+   "date": "2017-07-11",
+   "type": "conference-abstract",
+   "venue": "Bulletin of the American Physical Society",
+   "detail": "",
+   "authors": [
+    {
+     "name": "Minta Akin",
+     "me": false
+    },
+    {
+     "name": "Ryan Crum",
+     "me": false
+    },
+    {
+     "name": "John A. Lind",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Michael A. Homel",
+     "me": false
+    },
+    {
+     "name": "Ryan Hurley",
+     "me": false
+    },
+    {
+     "name": "Eric B. Herbold",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2735705038",
+   "doi": null,
+   "title": "Phase transitions and melting on the Hugoniot of Mg2SiO4 forsterite: new diffraction and temperature results",
+   "year": 2017,
+   "date": "2017-07-10",
+   "type": "conference-abstract",
+   "venue": "Bulletin of the American Physical Society",
+   "detail": "",
+   "authors": [
+    {
+     "name": "Paul D. Asimow",
+     "me": false
+    },
+    {
+     "name": "Minta Akin",
+     "me": false
+    },
+    {
+     "name": "Michael A. Homel",
+     "me": false
+    },
+    {
+     "name": "Ryan Crum",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "John E. Lind",
+     "me": false
+    },
+    {
+     "name": "Joel V. Bernier",
+     "me": false
+    },
+    {
+     "name": "J. L. Mosenfelder",
+     "me": false
+    },
+    {
+     "name": "A. M. Dillman",
+     "me": false
+    },
+    {
+     "name": "Barbara Lavina",
+     "me": false
+    },
+    {
+     "name": "S. Lee",
+     "me": false
+    },
+    {
+     "name": "Oleg V. Fat’yanov",
+     "me": false
+    },
+    {
+     "name": "M. Newman",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2614756363",
+   "doi": "https://doi.org/10.1103/physrevlett.118.205501",
+   "title": "Local Structure and Short-Range Order in a NiCoCr Solid Solution Alloy",
+   "year": 2017,
+   "date": "2017-05-19",
+   "type": "article",
+   "venue": "Physical Review Letters",
+   "detail": "118 (20), 205501",
+   "authors": [
+    {
+     "name": "Fuxiang Zhang",
+     "me": false
+    },
+    {
+     "name": "Shijun Zhao",
+     "me": false
+    },
+    {
+     "name": "Ke Jin",
+     "me": false
+    },
+    {
+     "name": "Haizhou Xue",
+     "me": false
+    },
+    {
+     "name": "Gihan Velişa",
+     "me": false
+    },
+    {
+     "name": "Hongbin Bei",
+     "me": false
+    },
+    {
+     "name": "Rong Huang",
+     "me": false
+    },
+    {
+     "name": "J. Y. Peter Ko",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Jöerg C. Neuefeind",
+     "me": false
+    },
+    {
+     "name": "William J. Weber",
+     "me": false
+    },
+    {
+     "name": "Yanwen Zhang",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2620328871",
+   "doi": "https://doi.org/10.1080/08940886.2017.1316124",
+   "title": "InSitμ@CHESS, a Resource for Studying Structural Materials",
+   "year": 2017,
+   "date": "2017-05-04",
+   "type": "article",
+   "venue": "Synchrotron Radiation News",
+   "detail": "30 (3), 4–8",
+   "authors": [
+    {
+     "name": "Matthew P. Miller",
+     "me": false
+    },
+    {
+     "name": "Mark Obstalecki",
+     "me": false
+    },
+    {
+     "name": "Ernest Fontes",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Jacob P. C. Ruff",
+     "me": false
+    },
+    {
+     "name": "A.J. Beaudoin",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2604685987",
+   "doi": "https://doi.org/10.1007/s11837-017-2298-6",
+   "title": "Validating a Model for Welding Induced Residual Stress Using High-Energy X-ray Diffraction",
+   "year": 2017,
+   "date": "2017-03-15",
+   "type": "article",
+   "venue": "JOM",
+   "detail": "69 (5), 893–899",
+   "authors": [
+    {
+     "name": "Justin C. Mach",
+     "me": false
+    },
+    {
+     "name": "Chris Budrow",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Jacob P. C. Ruff",
+     "me": false
+    },
+    {
+     "name": "Jun‐Sang Park",
+     "me": false
+    },
+    {
+     "name": "John Okasinski",
+     "me": false
+    },
+    {
+     "name": "A.J. Beaudoin",
+     "me": false
+    },
+    {
+     "name": "Matthew P. Miller",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2783866697",
+   "doi": null,
+   "title": "Combining In-Situ X-ray Imaging with Computational Modeling to Understand Granular Deformation during Dynamic Loading",
+   "year": 2017,
+   "date": "2017-03-15",
+   "type": "conference-abstract",
+   "venue": "Bulletin of the American Physical Society",
+   "detail": "2017",
+   "authors": [
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2647532372",
+   "doi": null,
+   "title": "Probing Dynamics in Granular Media of Contrasting Geometries via X-Ray Phase Contrast Imaging and PDV",
+   "year": 2017,
+   "date": "2017-03-14",
+   "type": "conference-abstract",
+   "venue": "Bulletin of the American Physical Society",
+   "detail": "2017",
+   "authors": [
+    {
+     "name": "Ryan Crum",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Jon Lind",
+     "me": false
+    },
+    {
+     "name": "Michael A. Homel",
+     "me": false
+    },
+    {
+     "name": "Ryan Hurley",
+     "me": false
+    },
+    {
+     "name": "Eric B. Herbold",
+     "me": false
+    },
+    {
+     "name": "Minta Akin",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2738726148",
+   "doi": null,
+   "title": "Understanding Grain-Scale Mechanisms in Dynamic Compaction of Granular Materials",
+   "year": 2017,
+   "date": "2017-03-13",
+   "type": "conference-abstract",
+   "venue": "Bulletin of the American Physical Society",
+   "detail": "2017",
+   "authors": [
+    {
+     "name": "Michael A. Homel",
+     "me": false
+    },
+    {
+     "name": "Eric B. Herbold",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Jonathan F. Lind",
+     "me": false
+    },
+    {
+     "name": "Ryan Hurly",
+     "me": false
+    },
+    {
+     "name": "Ryan Crum",
+     "me": false
+    },
+    {
+     "name": "Minta Akin",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2589063405",
+   "doi": "https://doi.org/10.1016/j.actamat.2017.02.042",
+   "title": "Modeling slip system strength evolution in Ti-7Al informed by in-situ grain stress measurements",
+   "year": 2017,
+   "date": "2017-02-16",
+   "type": "article",
+   "venue": "Acta Materialia",
+   "detail": "128, 406–417",
+   "authors": [
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Paul A. Shade",
+     "me": false
+    },
+    {
+     "name": "Nathan R. Barton",
+     "me": false
+    },
+    {
+     "name": "Jun‐Sang Park",
+     "me": false
+    },
+    {
+     "name": "Péter Kenesei",
+     "me": false
+    },
+    {
+     "name": "David B. Menasche",
+     "me": false
+    },
+    {
+     "name": "Joel V. Bernier",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2613575600",
+   "doi": null,
+   "title": "Three-Dimensional Measurements of Microstructure Evolution in Martensitic NiTi Using High Energy Diffraction Microscopy",
+   "year": 2017,
+   "date": "2017-01-01",
+   "type": "conference-paper",
+   "venue": "The International Conference on Shape Memory and Superelastic Technologies (SMST), May 15 - 19, 2017",
+   "detail": "80–81",
+   "authors": [
+    {
+     "name": "Ashley Bucsek",
+     "me": false
+    },
+    {
+     "name": "Harshad M. Paranjape",
+     "me": false
+    },
+    {
+     "name": "Branden B. Kappes",
+     "me": false
+    },
+    {
+     "name": "Aaron P. Stebner",
+     "me": false
+    },
+    {
+     "name": "Darren S. Dale",
+     "me": false
+    },
+    {
+     "name": "Peter Ko",
+     "me": false
+    },
+    {
+     "name": "Margaret K. A. Koker",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2466289181",
+   "doi": "https://doi.org/10.1016/j.actamat.2016.06.020",
+   "title": "Determining heterogeneous slip activity on multiple slip systems from single crystal orientation pole figures",
+   "year": 2016,
+   "date": "2016-06-27",
+   "type": "article",
+   "venue": "Acta Materialia",
+   "detail": "116, 200–211",
+   "authors": [
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Matthew P. Miller",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2540525029",
+   "doi": null,
+   "title": "High Energy X-Ray Diffraction Studies Of Heterogeneous Slip In Plastically Deforming Single Crystals",
+   "year": 2016,
+   "date": "2016-02-01",
+   "type": "dissertation",
+   "venue": "eCommons (Cornell University)",
+   "detail": "",
+   "authors": [
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2056504734",
+   "doi": "https://doi.org/10.1107/s1600576714005779",
+   "title": "Connecting heterogeneous single slip to diffraction peak evolution in high-energy monochromatic X-ray experiments",
+   "year": 2014,
+   "date": "2014-05-10",
+   "type": "article",
+   "venue": "Journal of Applied Crystallography",
+   "detail": "47 (3), 887–898",
+   "authors": [
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Matthew P. Miller",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W20119308",
+   "doi": null,
+   "title": "Studying slip system activity in deforming single crystals using high-energy X-ray diffraction",
+   "year": 2014,
+   "date": "2014-01-01",
+   "type": "article",
+   "venue": "Purdue e-Pubs (Purdue University System)",
+   "detail": "",
+   "authors": [
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Matthew P. Miller",
+     "me": false
+    }
+   ]
+  },
+  {
+   "id": "https://openalex.org/W2029435131",
+   "doi": "https://doi.org/10.1063/1.4793230",
+   "title": "An experimental system for high temperature X-ray diffraction studies with in situ mechanical loading",
+   "year": 2013,
+   "date": "2013-03-01",
+   "type": "article",
+   "venue": "Review of Scientific Instruments",
+   "detail": "84 (3), 033902",
+   "authors": [
+    {
+     "name": "Benjamin B. Oswald",
+     "me": false
+    },
+    {
+     "name": "Jay C. Schuren",
+     "me": false
+    },
+    {
+     "name": "Darren C. Pagan",
+     "me": true
+    },
+    {
+     "name": "Matthew P. Miller",
+     "me": false
+    }
+   ]
+  }
+ ]
+}
