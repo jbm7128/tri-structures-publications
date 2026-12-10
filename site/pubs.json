@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:03:18+00:00",
+ "updated": "2026-12-10T17:09:03+00:00",
  "orcid": "0000-0001-8638-6546",
  "pubs": [
   {
@@ -3710,54 +3710,6 @@
     },
     {
      "name": "Minta Akin",
-     "me": false
-    }
-   ]
-  },
-  {
-   "id": "https://openalex.org/W4255201832",
-   "doi": "https://doi.org/10.1063/1.5068756.1",
-   "title": "10.1063/1.5068756.1",
-   "year": 2019,
-   "date": "2019-01-07",
-   "type": "dataset",
-   "venue": "Default Digital Object Group",
-   "detail": "",
-   "authors": [
-    {
-     "name": "Kamalika Chatterjee",
-     "me": false
-    },
-    {
-     "name": "A. J. Beaudoin1,2,",
-     "me": false
-    },
-    {
-     "name": "Darren C. Pagan",
-     "me": true
-    },
-    {
-     "name": "P. A. Shade3,",
-     "me": false
-    },
-    {
-     "name": "H. T. Philipp4,",
-     "me": false
-    },
-    {
-     "name": "Mark W. Täte",
-     "me": false
-    },
-    {
-     "name": "S. M. Gruner2,4,5,",
-     "me": false
-    },
-    {
-     "name": "P. Kenesei6, and",
-     "me": false
-    },
-    {
-     "name": "J.-S. Park6",
      "me": false
     }
    ]
