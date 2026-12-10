@@ -16,6 +16,7 @@ skip_types = [
 	'supplementary-materials',
 	'grant',
 	'libguides',
+	'dataset',
 ]
 
 
